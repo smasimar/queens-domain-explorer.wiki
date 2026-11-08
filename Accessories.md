@@ -44,6 +44,10 @@ What each accessory does, with the real numbers. The in-game descriptions are mo
 | Starvation Asanawa | all Meal bonuses are switched off |
 | Preservation Asanawa | your Main Weapons get no XP |
 | Mask of Second Sight | with the right lens fitted, shows and dispels the magic of the four gods |
+| Fossilized Fish | +15% resistance to all status ailments, Luck +25 (drop chance ×2.25) |
+| Fossilized Anemone | falling into deep water or a pit puts you back on safe ground with no damage |
+| Flying Mushroom Fossil | hold Jump in the air to fly straight up at 5 m/s, up to 20 m per charge; the charge refills in 34 s |
+| Sonic Crystal Fossil | movement speed ×2 |
 
 ¹ The Jasper Tear Charm and the Orbewa Holy Amulet also carry a `MagicPoisonDegenMultiplier` value (1 and 0.5). Nothing in the game reads it: it is not in any Blueprint and not in the game executable. It has no effect.
 
@@ -81,7 +85,7 @@ Each ailment's resistance = its own value + `AllResistances`, clamped to 0–100
   - Poison: damage per tick × (1 − R).
   - Weaken: the extra damage you take is scaled by (1 − R).
   - Disease: the attack power loss is scaled by (1 − R).
-  - Heavy: the attack and charge speed loss is scaled by (1 − R).
+  - Heavy: the attack and charge speed loss and the movement slow-down are scaled by (1 − R).
   - Sticky: wears off 1 / (1 − R) times faster, so it lasts (1 − R) as long.
   - Binding: Ultra charge drains (1 − R) as fast.
 - `AllResistances` (Sacred Necklace and Royal Crest 0.25, Orbewa Holy Amulet 0.25, Chill Amulet 0.05) applies to the six ailments above. It does **not** apply to Magic Rot.
@@ -89,7 +93,7 @@ Each ailment's resistance = its own value + `AllResistances`, clamped to 0–100
 
 ### Luck and drops
 
-- Luck from all accessories is added (White Branch 20, Thief's Mask 10, Chill Amulet 5, Jank 5), plus Luck from Fish Meals.
+- Luck from all accessories is added (Fossilized Fish 25, White Branch 20, Thief's Mask 10, Chill Amulet 5, Jank 5), plus Luck from Fish Meals.
 - Drop chance bonus = Luck ÷ 100 × 5. The drop roll uses a multiplier of 1 + that bonus, so Luck 20 doubles the drop chance and Luck 10 makes it ×1.5.
 
 ### Recharge and Ultra
@@ -107,12 +111,21 @@ Each ailment's resistance = its own value + `AllResistances`, clamped to 0–100
 - **Stagnation Asanawa** and **Preservation Asanawa** block XP and Main Weapon XP completely.
 - **Starvation Asanawa** makes the game ignore every Meal you have eaten: Chicken (max HP), Meat (damage), Clam (attack speed), Lobster (magic rate), Fish (resistances, Luck) and Pizza (healing).
 
+### Fossils
+
+The four fossils are accessories too, but the game keeps them in a separate folder (`/Game/Artifacts/`).
+
+- **Fossilized Fish**: `AllResistances` 0.15 and Luck 25. Its description ("fills your belly") is only flavour. The stats are about the same as 7 or 8 Fish Meals (+2% resistance and +1 Luck each).
+- **Fossilized Anemone** (`ItemTags.PitImmunity`): when you fall into deep water or a death pit, the game skips the pit damage and puts you back on safe ground.
+- **Flying Mushroom Fossil**: hold Jump while in the air to boost straight up at 500 units/s (5 m/s). One charge gives up to 2000 units (20 m) of height. `RechargeTime` is 34 s.
+- **Sonic Crystal Fossil**: `MovementSpeedMultiplier` 2 multiplies your maximum walk and run speed by 2.
+
 ### King Abraon's Crown
 
 While you wear it, enemies that spawn get ×2 HP and ×2 damage and give ×2 XP when killed.
 
 ## Sources
 
-- Accessory values: `DataTags` on each `FS_ItemData` asset under `/Game/Items/Accessories/`.
-- Formulas: `PlayerStatsAndUtils`, `FS_PlayerChar`, `PlayerHealthRegenCalculations`, `PlayerMathFunctions`, `DaggerChargeLogic`, `EnergyChargeLogic`, `MagicPoisonDebuffLogic`, `SpawnItemDrop` and `EnemyBase`.
+- Accessory values: `DataTags` on each `FS_ItemData` asset under `/Game/Items/Accessories/` and `/Game/Artifacts/`.
+- Formulas: `PlayerStatsAndUtils`, `FS_PlayerChar`, `StrangeMushroomLogic`, `PlayerHealthRegenCalculations`, `PlayerMathFunctions`, `DaggerChargeLogic`, `EnergyChargeLogic`, `MagicPoisonDebuffLogic`, `SpawnItemDrop` and `EnemyBase`.
 - Constants: the `PlayerBalance` asset.
