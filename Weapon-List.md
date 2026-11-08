@@ -135,7 +135,7 @@ Grouped by the Data Module that upgrades them; within each group, in inventory o
 - "Hits heal X% of the damage" works like the Blood Angel Pendant: each hit heals the player character for that share of the damage dealt.
 - Status durations ("inflicts Heavy (10 s)") are how long the effect lasts on the enemy.
 - Area of effect is the radius of the special attack, in metres (100 game units = 1 m).
-- Energy weapons use Energy Cells; see [Recharge and Ultra](Player-Stats#recharge-and-ultra) on the Player Stats page.
+- Energy weapons use Energy Cells; see [Recharge and Ultra](Character-Stats#recharge-and-ultra) on the Character Stats page.
 - The Nyx Thorn Blade ignores weapon level: its damage is always the same.
 
 ## Sources

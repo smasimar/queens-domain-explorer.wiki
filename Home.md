@@ -7,7 +7,7 @@ Research notes on Queen's Domain game mechanics, taken from the game's own data.
   - [Main Weapon List](Weapon-List): all 106 Main Weapons.
   - [Throwing Weapon List](Throwing-Weapon-List): all 25 Throwing Weapons.
 - [Mechanics](Mechanics)
-  - [Player Stats](Player-Stats): how the player character's stats are calculated and how bonuses combine.
+  - [Character Stats](Character-Stats): how the player character's stats are calculated and how bonuses combine.
   - [Weapon Damage](Weapon-Damage): Power, levels, upgrades, speed, Throwing Weapon recharge.
   - [Damage Types](Damage-Types): damage types, enemy resistances, Poison and Azure Fire.
   - [Resource Generation](Resource-Generation): resources, Weapon XP and special attack charges.

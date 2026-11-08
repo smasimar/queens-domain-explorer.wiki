@@ -55,7 +55,7 @@ What each accessory does, with the real numbers. The in-game descriptions are mo
 
 ³ Only enemies that spawn while the player character wears the crown are affected, which is why its description says the curse "may take some time to take effect".
 
-How these values combine with each other and with Meals, levels and weapons is on the [Player Stats](Player-Stats) page.
+How these values combine with each other and with Meals, levels and weapons is on the [Character Stats](Character-Stats) page.
 
 ## Fossils
 

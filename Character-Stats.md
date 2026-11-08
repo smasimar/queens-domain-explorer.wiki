@@ -1,10 +1,10 @@
-# Player Stats
+# Character Stats
 
-Part of [Mechanics](Mechanics): [Player Stats](Player-Stats) · [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
+Part of [Mechanics](Mechanics): [Character Stats](Character-Stats) · [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
 
 How the player character's stats are calculated: attack power, damage reduction, max HP, healing, status resistance, Luck, recharge, Ultra and XP, and how bonuses from accessories, Meals and levels combine. What each accessory gives is on the [Accessories](Accessories) page. Game version: 1.01.05 (patch of 6 November 2026).
 
-Most values from all equipped accessories (and from the Main Weapon in hand, where it has them) are **added together** before they are used (the game's `GetSimpleSumStat`). Two of them multiply instead: damage reduction and Throwing Weapon recharge time.
+Most values from all equipped accessories are **added together** before they are used (the game's `GetSimpleSumStat`). Two of them multiply instead: damage reduction and Throwing Weapon recharge time.
 
 ## Damage and defense
 

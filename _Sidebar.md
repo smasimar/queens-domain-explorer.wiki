@@ -5,7 +5,7 @@
   - [Main Weapon List](Weapon-List)
   - [Throwing Weapon List](Throwing-Weapon-List)
 - [Mechanics](Mechanics)
-  - [Player Stats](Player-Stats)
+  - [Character Stats](Character-Stats)
   - [Weapon Damage](Weapon-Damage)
   - [Damage Types](Damage-Types)
   - [Resource Generation](Resource-Generation)
