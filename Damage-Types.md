@@ -1,6 +1,6 @@
 # Damage Types
 
-Part of [Mechanics](Mechanics): [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
+Part of [Mechanics](Mechanics): [Player Stats](Player-Stats) · [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
 
 How damage types, enemy resistances, Poison and Azure Fire work. This applies to Main Weapons and Throwing Weapons alike. Values come from the game's own Blueprint code (`EnemyBase`, `DamageUtils`) and the `PlayerBalance` asset. Game version: 1.01.05 (patch of 6 November 2026).
 
@@ -92,7 +92,7 @@ Example: a hit adds 24 poison, so the enemy takes 2 per second. After 6 seconds 
 
 Fire and poison ticks are damage-over-time hits with no physical type, so Slash, Pierce and Impact resistances do not change them. Their only resistance step is the fire or poison level when they are applied. Life steal does not heal from these ticks.
 
-For Poison and Magic Rot on the player, see Status resistance on the [Accessories](Accessories) page.
+For Poison and Magic Rot on the player, see [Status resistance](Player-Stats#status-resistance) on the Player Stats page.
 
 ## Sources
 

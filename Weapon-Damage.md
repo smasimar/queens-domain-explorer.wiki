@@ -1,12 +1,12 @@
 # Weapon Damage
 
-Part of [Mechanics](Mechanics): [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
+Part of [Mechanics](Mechanics): [Player Stats](Player-Stats) · [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
 
 How Main Weapon and Throwing Weapon damage works: Power, levels, upgrades, speed, charges and recharge. Game version: 1.01.05 (patch of 6 November 2026).
 
 ## Main Weapons
 
-- **Power** on the weapon screen is the weapon's damage multiplier × 10. Power 10 means the weapon hits for 1.0 × the player character's attack power; Power 14 means 1.4 ×. Attack power is shown on the status screen (base 10, +0.75 per level, +0.75 per Meat Meal, then accessory bonuses; see [Accessories](Accessories)).
+- **Power** on the weapon screen is the weapon's damage multiplier × 10. Power 10 means the weapon hits for 1.0 × the player character's attack power; Power 14 means 1.4 ×. Attack power is shown on the status screen (base 10, +0.75 per level, +0.75 per Meat Meal, then accessory bonuses; see [Player Stats](Player-Stats)).
 - **Special** is the same multiplier for the weapon's special (secondary) attack.
 - **Weapon level** adds **+3% Power per level**, shown as "+X%" next to Power. Level 1 gives +0%, level 2 gives +3%, and so on to +24% at level 9. At **MAX** (level 10) the bonus is **+30%**. Weapons with a different maximum level get 3% × their maximum at MAX (for example +75% for the level-25 guest weapons).
 - Weapons need **100 weapon XP per level**. How weapons earn XP is on the [Weapon XP](Resource-Generation#weapon-xp) page.
@@ -23,7 +23,7 @@ How Main Weapon and Throwing Weapon damage works: Power, levels, upgrades, speed
 
 ### Damage
 
-- **Damage = the player character's attack power × the weapon's damage multiplier.** Attack power is the same value Main Weapons use (base 10, +0.75 per level, +0.75 per Meat Meal, then accessory, Disease and Berserk effects; see [Accessories](Accessories)).
+- **Damage = the player character's attack power × the weapon's damage multiplier.** Attack power is the same value Main Weapons use (base 10, +0.75 per level, +0.75 per Meat Meal, then accessory, Disease and Berserk effects; see [Player Stats](Player-Stats)).
 - The Main Weapon in hand does not change Throwing Weapon damage, and Throwing Weapons have no levels or upgrades.
 - Damage types and enemy resistances work as on the [Damage Types](Damage-Types) page. Some Throwing Weapons convert their damage: the Poisoned Dirk turns all of it into Poison (× 1.6) and Wodaso's Power Cube turns all of it into Azure Fire (× 1.2).
 

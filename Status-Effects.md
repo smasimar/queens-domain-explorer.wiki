@@ -1,6 +1,6 @@
 # Status Effects
 
-Part of [Mechanics](Mechanics): [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
+Part of [Mechanics](Mechanics): [Player Stats](Player-Stats) · [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
 
 What each status effect does to the player character and to enemies. The short descriptions are the game's own (from its Status Effects guide); the numbers come from the Blueprint code (`FS_PlayerChar`, `EnemyBase` and the status components) and the `PlayerBalance` asset. Game version: 1.01.05 (patch of 6 November 2026).
 
@@ -23,7 +23,7 @@ What each status effect does to the player character and to enemies. The short d
 
 ## On the player character
 
-The player character's resistance to an effect is set by accessories, Fish Meals and some Main Weapons (see Status resistance on the [Accessories](Accessories) page). With resistance R (0–100%):
+The player character's resistance to an effect is set by accessories, Fish Meals and some Main Weapons (see [Status resistance](Player-Stats#status-resistance) on the Player Stats page). With resistance R (0–100%):
 
 - At **100% the player character is immune**: the effect is not applied.
 - Below 100%, the effect is **weakened by R** and, for Heavy, Weaken, Sticky and Disease, it also **lasts (1 − R) as long**.
