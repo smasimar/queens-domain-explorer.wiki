@@ -7,7 +7,7 @@ The real numbers behind every Main Weapon. Values come from each weapon's stats 
 - **Power** on the weapon screen is the weapon's damage multiplier × 10. Power 10 means the weapon hits for 1.0 × your attack power; Power 14 means 1.4 ×. Your attack power is shown on the status screen (base 10, +0.75 per level, +0.75 per Meat Meal, then accessory bonuses; see [Accessories](Accessories)).
 - **Special** is the same multiplier for the weapon's special (secondary) attack.
 - **Weapon level** adds **+3% Power per level**, shown as "+X%" next to Power. Level 1 gives +0%, level 2 gives +3%, and so on to +24% at level 9. At **MAX** (level 10) the bonus is **+30%**. Weapons with a different maximum level get 3% × their maximum at MAX (for example +75% for the level-25 guest weapons).
-- Weapons need about **100 weapon XP per level**.
+- Weapons need **100 weapon XP per level**. How weapons earn XP is under [Weapon XP](#weapon-xp) below.
 - **Upgrading** (Ossi's upgrade machine) replaces both multipliers with the **Upgraded** values. After the upgrade the weapon level no longer adds anything. To upgrade a weapon you need:
   1. the weapon at MAX level,
   2. its Data Module brought to Ossi (see the table), and
@@ -16,6 +16,36 @@ The real numbers behind every Main Weapon. Values come from each weapon's stats 
 - **Damage type** is the type the weapon screen shows. How damage types, enemy resistances, Poison and Azure Fire work is on the [Damage Types](Damage-Types) page.
 - Weapons that do not set a value use the game's default: Power 10, speed 3 s (Average), damage type Slash, maximum level 10. The Power and speed defaults are confirmed in game (Ancient Short Sword: Power 10, Average).
 - **Evolution**: some weapons turn into another weapon, and two turn into an item (Jar Club, Trident). The table names the result; each weapon's own script decides when it happens.
+
+## Weapon XP
+
+Weapon XP comes from **resources**, which your attacks generate when they hit an enemy. It does **not** come from kills, and it does **not** depend on how much damage the hit deals.
+
+**Resources per attack** depend on what the attack spends:
+
+| Spent on the attack | Resources |
+|---|---|
+| Each second of power meter | 1 |
+| Each Energy Cell | 10 |
+| Each second of Throwing Weapon recharge | 0.1 |
+| Each weapon ability point (special attack charges) | 0.5 |
+
+- Area-of-effect hits give half.
+- Each attack counts **once**, even when it hits several enemies.
+- A "bonus" hit (more of its damage types are weaknesses than resistances) gives +10%; a "resisted" hit gives −10%. See [Damage Types](Damage-Types). Damage itself does not matter.
+- A charged attack gives a small extra bonus.
+
+**Weapon XP = resources × 1.5 × weapon XP multiplier.** The multiplier is 1 + the sum of `WeaponXPIncrease` from accessories: Training Band +50%, Extravagant Hourglass +50%, both +100%. The Preservation Asanawa blocks all weapon XP.
+
+**Spirit Oil** gives the weapon in your hand 250 XP (2.5 levels) directly. Accessory multipliers do not apply to it.
+
+### Farming weapon XP
+
+- **The enemy does not matter.** A starting-area enemy gives the same weapon XP per hit as an endgame enemy. Killing gives nothing extra.
+- **What matters is how much power meter (or Energy) you spend on hits.** With full-meter attacks, every weapon earns about 1.5 XP per second of meter spent, whatever its speed: a slow weapon spends more meter per swing but swings less often.
+- **Weakness and resistance change XP by only ±10%.** Hitting a weakness is slightly better; it is not worth seeking out tough enemies for it.
+- **Hitting a group does not help**, because each attack counts once. A single durable enemy that you can hit again and again without killing it works as well as anything.
+- Wear the Training Band and the Extravagant Hourglass for double weapon XP, and use Spirit Oil on the weapon you want to level.
 
 ## Weapons
 
@@ -144,5 +174,6 @@ In inventory order. "Power at MAX" is Power with the full level bonus. "—" in 
 ## Sources
 
 - Weapon values: `FS_WeaponStats` assets under `/Game/Items/Weapons/`.
+- Weapon XP: `FS_PlayerChar` (`EnemyWasDamaged`, `Grant XP Via Resource Gen to Weapon`, `GrantXPDirectlyToWeapon`, Spirit Oil), `PlayerStatsAndUtils` (`CalculateResourceGenForAttackCost`) and the `PlayerBalance` asset (`Resource Conversion To Weapon XP` 1.5, `Weapon XP Needed Per Level` 100, `WeaponXPOrbAmount` 2.5).
 - Formulas: `PlayerStatsAndUtils` (`GetWeaponPrimaryAttackPower`, `GetWeaponLevelAttackPowerMult`, `IsWeaponFullyLevelled`, `GetWeaponUpgradeCost`), the weapon screen (`WeaponStats`), the upgrade machine (`WeaponUpgradeEntry`) and `WeaponScriptBase`.
 - Constants: the `PlayerBalance` asset (speed thresholds, upgrade costs).
