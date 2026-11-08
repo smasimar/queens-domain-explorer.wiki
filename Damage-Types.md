@@ -74,9 +74,17 @@ Weapons with Poison convert part of each hit into poison (the "X% of damage as P
 On the enemy:
 
 - The poison amount is multiplied by the enemy's poison level (×1, ×1.25, ×0.5, ×0 for immune).
-- The poison is then dealt as damage over **12 ticks**.
+- The poison goes into a **poison pool** on the enemy and is dealt over **12 ticks, one per second**. Each tick deals pool ÷ 12. A pool below 1 does not tick.
 
-**Whether Poison stacks is not known yet.** The game hands the poison to native code (`ApplyPoisonInternal`), which cannot be read from the game files. It may add to the remaining poison or restart it.
+**Poison stacks, and the timer restarts.** When a new hit poisons an enemy that is already poisoned:
+
+1. The poison not yet dealt is kept: pool × (ticks left ÷ 12).
+2. The new poison is added to it.
+3. The 12-tick timer starts again, so each tick now deals (kept + new) ÷ 12.
+
+No poison is lost: the total poison damage is always the sum of everything you applied. Re-applying makes the ticks bigger but spreads the leftover over a new 12 seconds.
+
+Example: a hit adds 24 poison, so the enemy takes 2 per second. After 6 seconds (12 dealt, 12 left) another hit adds 24. The pool is now 12 + 24 = 36 over 12 new ticks, 3 per second. Total: 12 + 36 = 48 = 24 + 24.
 
 ## Damage over time and resistances
 
@@ -86,7 +94,8 @@ For Poison and Magic Rot on the player, see Status resistance on the [Accessorie
 
 ## Sources
 
-- `EnemyBase`: `DetermineTakenDamageMultiplier`, `TryApplyDamage`, `ApplyMagicFire`, `TickMagicFire`, `Directly Apply Poison`, `GetPoisonResistance`.
+- `EnemyBase`: `DetermineTakenDamageMultiplier`, `TryApplyDamage`, `ApplyMagicFire`, `TickMagicFire`, `Directly Apply Poison`, `GetPoisonResistance`, `GetMaxPoisonTicks`.
+- Native code in the game executable (`FS_EnemyCharacterBase::ApplyPoisonInternal` and its tick), read with a disassembler.
 - `DamageUtils`: `ConvertDamageToMagicFire`, `ConvertDamageToPoison`, `ApplyPoisonToDamage`.
 - `FS_PlayerChar`: `EnemyWasDamaged` (resource gain).
 - The `PlayerBalance` asset: `Enemy_*DamageMultiplier`, `MagicFireDamageMult` 1.2, `MagicFireDamage%PerTick` 0.25, `MagicFireDamageMinPerTick` 1, `PoisonDamageMult` 1.6, `PoisonDamageTickCount` 12, `CriticalHit_Resgen_Mult` and `ResistedHit_Resgen_Mult` (±0.1).
