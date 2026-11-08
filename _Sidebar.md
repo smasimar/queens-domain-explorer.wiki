@@ -8,5 +8,6 @@
   - [Weapon Damage](Weapon-Damage)
   - [Damage Types](Damage-Types)
   - [Resource Generation](Resource-Generation)
+  - [Stagger](Stagger)
 
 [Open the explorer](https://smasimar.github.io/queens-domain-explorer/)

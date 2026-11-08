@@ -1,6 +1,6 @@
 # Damage Types
 
-Part of [Mechanics](Mechanics): [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation)
+Part of [Mechanics](Mechanics): [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger)
 
 How damage types, enemy resistances, Poison and Azure Fire work. This applies to Main Weapons and Throwing Weapons alike. Values come from the game's own Blueprint code (`EnemyBase`, `DamageUtils`) and the `PlayerBalance` asset. Game version: 1.01.05 (patch of 6 November 2026).
 
@@ -48,7 +48,7 @@ The weapon screen shows the damage type:
 
 ### Hit labels and resource gain
 
-Each hit is also labelled by counting its types: if more of them are weaknesses than resistances, it is a **bonus** hit (+10% resource gain); if more are resistances, it is a **resisted** hit (−10% resource gain). With equal counts there is no label, even when the average multiplier is below 1. This only changes resource gain, not damage.
+Each hit is also labelled by counting its types: if more of them are weaknesses than resistances, it is a **bonus** hit (+10% resource gain); if more are resistances, it is a **resisted** hit (−10% resource gain). With equal counts there is no label, even when the average multiplier is below 1. This does not change damage; it changes resource gain and [Stagger](Stagger) (×1.5 on bonus hits, ×0.25 on resisted hits).
 
 ## Azure Fire (Magic Fire)
 

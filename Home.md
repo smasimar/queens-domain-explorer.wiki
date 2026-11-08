@@ -10,5 +10,6 @@ Research notes on Queen's Domain game mechanics, taken from the game's own data.
   - [Weapon Damage](Weapon-Damage): Power, levels, upgrades, speed, Throwing Weapon recharge.
   - [Damage Types](Damage-Types): damage types, enemy resistances, Poison and Azure Fire.
   - [Resource Generation](Resource-Generation): resources, Weapon XP and special attack charges.
+  - [Stagger](Stagger): stagger buildup, thresholds and what a stagger does.
 
 The explorer itself: https://smasimar.github.io/queens-domain-explorer/

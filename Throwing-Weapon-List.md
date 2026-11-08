@@ -7,7 +7,7 @@ Every Throwing Weapon with its numbers, in inventory order. How to read them is 
 - **Damage** is a multiplier of your attack power (0.3 = 30%).
 - **Recharge** is the time for one thrown copy to return, before Silver Bangle, Thief's Mask and magic rate.
 - **Speed** is the label the item screen shows.
-- **Stagger force** is how hard the hit staggers enemies.
+- **Stagger force** sets how much [stagger](Stagger) a hit adds: force × recharge time × 0.2.
 
 | Throwing Weapon | Damage (× attack power) | Recharge (s) | Speed | Stagger force | Damage type | Notes |
 |---|---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Every Throwing Weapon with its numbers, in inventory order. How to read them is 
 | Poisoned Dirk | 1.1 | 16 | Slow | 0.5 | Poison | all damage becomes Poison (× 1.6) |
 | Paralytic Needle | 0.1 | 24 | Very Slow | 1 | Paralysis | paralyzes (0.66 s) |
 | Epha Dagger | 0.8 | ? | Slow | 1.2 | Heavy | inflicts Heavy (6 s) |
-| Mystical Nut of the White Tree | 0.3 | 20 | Very Slow | 3 | Absolute | enemies it kills: drop chance +200% |
+| Mystical Nut of the White Tree | 0.3 | 20 | Very Slow | 3 | Absolute | enemies it hits: drop chance +200% |
 | Bone Blade | 0.4 | 13 | Slow | 0.66 | Weaken | inflicts Weaken (5 s) |
 | Okbujo's Gaze | 2 | 20 | Very Slow | 1 | Magic Fire |  |
 | High Performance Blade | 0.9 | 9 | Fast | 2 | Pierce + Slash | inflicts Heavy (10 s) |
@@ -42,7 +42,7 @@ Every Throwing Weapon with its numbers, in inventory order. How to read them is 
 ## Notes
 
 - "Hits heal 100% of the damage" (Vampiric Blade) works like life steal on Main Weapons: each hit heals you for that share of the damage it deals.
-- "Enemies it kills: drop chance +200%" (Mystical Nut of the White Tree) adds to the drop roll of an enemy killed by the nut.
+- "Enemies it hits: drop chance +200%" (Mystical Nut of the White Tree): a hit marks the enemy, and when it dies its drop roll gets +200%.
 - The Strange Stone Block becomes Wodaso's Power Cube when its Epha magic is dispelled (item description).
 - What the Power Cube's "jackpot" does was not traced.
 

@@ -5,5 +5,6 @@ How the game's combat numbers work, taken from its Blueprint code and native cod
 - [Weapon Damage](Weapon-Damage): Main Weapon Power, levels, upgrades and speed; Throwing Weapon damage, charges, recharge and the Dagger Belt.
 - [Damage Types](Damage-Types): how damage types and enemy resistances combine, and how Poison and Azure Fire work.
 - [Resource Generation](Resource-Generation): how attacks generate resources, and how resources give Weapon XP and special attack charges.
+- [Stagger](Stagger): how hits build stagger on enemies, what changes it, and what a stagger does.
 
 The weapons themselves are under [Weapons](Weapons); accessory effects are on [Accessories](Accessories).
