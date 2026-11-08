@@ -6,8 +6,30 @@ How special attack charges fill, and what each weapon needs. Game version: 1.01.
 
 Weapons whose special attack uses charges store **points**. Each charge costs a set number of points (different for each weapon), and a weapon holds up to its maximum number of charges. A weapon gains points in one of two ways:
 
-- **From resources** (`ChargeViaResourceGen`): every time the weapon's hits generate resources (see [Weapon XP](Weapon-XP)), it gains resources × 1.5 points. Hits from a special attack that spent charges give no points. So these weapons charge faster when your attacks spend more power meter or Energy.
+- **From resources** (`ChargeViaResourceGen`): every time the weapon's hits generate resources, it gains resources × 1.5 points. See [Resource generation](#resource-generation) below.
 - **Over time** (`ChargeOverTime`): the weapon gains 0.33 points per second. It does **not** gain anything from resources, so how you fight does not matter. While you have Binding, these weapons lose points instead (slower with Binding resistance).
+
+## Resource generation
+
+Resource-charged weapons fill from **resources**, which your attacks generate when they hit an enemy. The same resources also give [Weapon XP](Weapon-XP). Charges do **not** come from kills, and do **not** depend on how much damage the hit deals.
+
+**Resources per attack** depend on what the attack spends:
+
+| Spent on the attack | Resources |
+|---|---|
+| Each second of power meter | 1 |
+| Each Energy Cell | 10 |
+
+- Area-of-effect hits give half.
+- Each attack counts **once**, even when it hits several enemies.
+- A "bonus" hit (more of its damage types are weaknesses than resistances) gives +10%; a "resisted" hit gives −10%. See [Damage Types](Damage-Types).
+- A charged attack gives a small extra bonus.
+- **A special attack that spends charges gives no points**, so a weapon cannot refill itself with its own special attack.
+- **Throwing Weapon hits give no points** to your Main Weapon: their resources are credited to the Throwing Weapon.
+
+**Points gained = resources × 1.5 × magic rate.** In practice: about 1.5 points per second of power meter spent on hits, or 15 points per Energy Cell. The enemy does not matter, so any enemy you can hit again and again works.
+
+## Magic rate
 
 Both kinds are multiplied by your **magic rate**: Akumu Amulet +20%, Chill Amulet +10%, Zerkhander and Starlight Blade while held, and Lobster Meals.
 
