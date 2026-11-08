@@ -57,9 +57,9 @@ What each status effect does is on the [Status Effects](Status-Effects) page.
 |---|---|---|
 | Travel Crystal Fragment | travel to the last Crystal Monument the player character used | no, it breaks |
 | Travel Crystal | travel to the last Crystal Monument the player character used | yes |
-| Wing Stone Fragment | travel to a Wing Altar | no, it crumbles |
-| Wing Stone | travel to a Wing Altar | yes |
-| Pigeon Fossil | travel to a Crystal Monument | yes |
+| Wing Stone Fragment | travel to a Wing Altar of choice | no, it crumbles |
+| Wing Stone | travel to a Wing Altar of choice | yes |
+| Pigeon Fossil | travel to a Crystal Monument of choice | yes |
 
 ## Other
 
