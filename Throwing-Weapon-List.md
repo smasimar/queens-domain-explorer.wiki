@@ -1,8 +1,8 @@
 # Throwing Weapon List
 
-Part of [Throwing Weapons](Throwing-Weapons): [Throwing Weapon List](Throwing-Weapon-List) · [How Throwing Weapons Work](Throwing-Weapon-Mechanics)
+Part of [Weapons](Weapons): [Main Weapon List](Weapon-List) · [Throwing Weapon List](Throwing-Weapon-List)
 
-Every Throwing Weapon with its numbers, in inventory order. How to read them is on [How Throwing Weapons Work](Throwing-Weapon-Mechanics). Game version: 1.01.05 (patch of 6 November 2026).
+Every Throwing Weapon with its numbers, in inventory order. How to read them is on [Weapon Damage](Weapon-Damage#throwing-weapons). Game version: 1.01.05 (patch of 6 November 2026).
 
 - **Damage** is a multiplier of your attack power (0.3 = 30%).
 - **Recharge** is the time for one thrown copy to return, before Silver Bangle, Thief's Mask and magic rate.

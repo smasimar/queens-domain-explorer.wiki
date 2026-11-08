@@ -1,5 +1,7 @@
 # Damage Types
 
+Part of [Mechanics](Mechanics): [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation)
+
 How damage types, enemy resistances, Poison and Azure Fire work. This applies to Main Weapons and Throwing Weapons alike. Values come from the game's own Blueprint code (`EnemyBase`, `DamageUtils`) and the `PlayerBalance` asset. Game version: 1.01.05 (patch of 6 November 2026).
 
 ## Physical damage types

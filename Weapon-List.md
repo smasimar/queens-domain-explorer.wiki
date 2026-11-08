@@ -1,8 +1,8 @@
 # Main Weapon List
 
-Part of [Main Weapons](Main-Weapons): [Main Weapon List](Weapon-List) · [How Weapon Damage Works](Weapon-Damage) · [Special Attack Charges](Special-Attack-Charges) · [Weapon XP](Weapon-XP)
+Part of [Weapons](Weapons): [Main Weapon List](Weapon-List) · [Throwing Weapon List](Throwing-Weapon-List)
 
-Every Main Weapon with its numbers. How to read them is on [How Weapon Damage Works](Weapon-Damage); damage types are on [Damage Types](Damage-Types). Game version: 1.01.05 (patch of 6 November 2026).
+Every Main Weapon with its numbers. How to read them is on [Weapon Damage](Weapon-Damage); damage types are on [Damage Types](Damage-Types). Game version: 1.01.05 (patch of 6 November 2026).
 
 Grouped by the Data Module that upgrades them; within each group, in inventory order. "Power at MAX" is Power with the full level bonus.
 
