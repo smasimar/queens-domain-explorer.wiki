@@ -11,7 +11,7 @@ Research notes on Queen's Domain game mechanics, taken from the game's own data.
   - [Character Stats](Character-Stats): how the player character's stats are calculated and how bonuses combine.
   - [Weapon Damage](Weapon-Damage): Power, levels, upgrades, speed, Throwing Weapon recharge.
   - [Damage Types](Damage-Types): damage types, enemy resistances, Poison and Azure Fire.
-  - [Resource Generation](Resource-Generation): resources, Weapon XP and special attack charges.
+  - [Resource Generation](Resource-Generation): resources, Weapon XP, special attack charges and Grimoire ink.
   - [Stagger](Stagger): stagger buildup, thresholds and what a stagger does.
   - [Status Effects](Status-Effects): what each status effect does to the player character and to enemies.
 

@@ -2,7 +2,7 @@
 
 Part of [Mechanics](Mechanics): [Character Stats](Character-Stats) · [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
 
-How attacks generate resources, and how resources become Weapon XP and special attack charges. Game version: 1.01.05 (patch of 6 November 2026).
+How attacks generate resources, and how resources become Weapon XP, special attack charges and Grimoire ink. Game version: 1.01.05 (patch of 6 November 2026).
 
 ## Resources
 
@@ -108,7 +108,16 @@ Both kinds are multiplied by the player character's **magic rate**: Akumu Amulet
 
 ? Not set in the weapon's data; the game's default is not known.
 
+## Grimoire ink
+
+While the player character carries the [Witch's Grimoire](Consumables), resources also fill its quill with ink. Each full ink gives the Grimoire one more use (see the [password list](Consumables#witchs-grimoire-passwords)).
+
+- **Ink points gained = resources × 0.1.** With the **Grimoire Ink Enhancer** (found in the Ancient World secret zone, `760_SZ_AUT`), it is × 0.3, three times as fast.
+- **One ink needs 100 points**: about 1,000 resources without the Enhancer, about 333 with it.
+- Points stop at 101 and reset to 0 when an ink is made, so extra resources past a full ink are lost.
+
 ## Sources
 
 - Weapon XP: `FS_PlayerChar` (`EnemyWasDamaged`, `Grant XP Via Resource Gen to Weapon`, `GrantXPDirectlyToWeapon`, Spirit Oil), `PlayerStatsAndUtils` (`CalculateResourceGenForAttackCost`) and the `PlayerBalance` asset (`Resource Conversion To Weapon XP` 1.5, `Weapon XP Needed Per Level` 100, `WeaponXPOrbAmount` 2.5).
 - Special charges: `WeaponScriptBase` (`ResourcesGenerated`, `AddToCharge`, `ApplyCooldownWeaponAbilityPointGen`, `ApplyBindingAbilityPointDegen`) and the `PlayerBalance` asset (`Resource Conversion To Weapon Ability Points` 1.5, `Cooldown Weapon Ability Points Gen / Second` 0.33).
+- Grimoire ink: `FS_PlayerChar` (`Grant Grimoire Ink Points Via Resource Gen`) and the `PlayerBalance` asset (`ResourceConversionToGrimoireInk` 0.1, `ResourceConversionToGrimoireInkWithUpgrade` 0.3, `GrimoireInkRequirement` 100).
