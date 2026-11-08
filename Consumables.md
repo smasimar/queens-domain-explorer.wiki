@@ -64,10 +64,50 @@ What each status effect does is on the [Status Effects](Status-Effects) page.
 
 | Item | Effect |
 |---|---|
-| Memento Mirror | reveals things that are otherwise hidden ("reveals details that you could swear were not there before") |
-| Witch's Grimoire | inscribe words in its pages. It has 3 uses, plus one for every ink it makes; ink fills from the resources the player character's attacks generate. |
-| Pigeon Fossil | no gameplay effect was found ("Long live the new flesh") |
-| Ratpod | starts a teleport after 2 s; the destination was not traced |
+| Memento Mirror | used at certain places to summon the spirits of NPCs whose questline is complete, so that they give their memento |
+| Witch's Grimoire | write a password in it to receive a bonus weapon, accessory or item (see [Witch's Grimoire passwords](#witchs-grimoire-passwords)). It has 3 uses, plus one for every ink it makes; ink fills from the resources the player character's attacks generate. |
+| Pigeon Fossil | travel to any Crystal Monument (probably only unlocked ones). Reusable. |
+| Ratpod | an easter egg: it plays a cutscene that ends with the game over screen |
+
+## Witch's Grimoire passwords
+
+Each password gives the listed items once. Write it in capital letters. All 33 passwords are confirmed against the game's data: the game stores only a SHA-256 hash of each password, and every password below matches one.
+
+| # | Password | Gives |
+|---|---|---|
+| 1 | `B0BARLEY` | BoBladely |
+| 2 | `BIOGENESIS` | Witch's Scythe |
+| 3 | `BIRDLAY` | Bird Flail |
+| 4 | `BLINGE` | Ring of Fire |
+| 5 | `BYRDSEEDE` | Feathered Hooked Falx |
+| 6 | `CAPUTMORTUM` | Anima Mundi Blessing |
+| 7 | `CERB` | Dusty |
+| 8 | `DETESTABLEDARLING` | Detestable Demon's Kanabo |
+| 9 | `DEVILSPIRE` | Manroom Cross |
+| 10 | `DREAMSPRING` | Akumu Amulet |
+| 11 | `DUNGEONCHILL` | Chill Amulet |
+| 12 | `EYEPEA` | Dream Weaver's Colossal Syringe |
+| 13 | `FLYKNIGHT` | Saurian Wing |
+| 14 | `GEOMETRIZER` | Virtua Nail-Bat |
+| 15 | `GHOSTAFTER` | Ghost Spear |
+| 16 | `HAGGARDCRONE` | Hag's Ritual Dagger |
+| 17 | `HARKTHEGHOUL` | Lamp Mace |
+| 18 | `HARPO` | Cudgel of Silence |
+| 19 | `HEMPIE` | Radioactive Blade + Hempie's SVT 38 |
+| 20 | `JAYPHOTIC` | How to Tolerate Jank |
+| 21 | `LUNAARCANA` | Lunar Polearm |
+| 22 | `MAGICALMARTINI` | Scythetini |
+| 23 | `PALEABYSS` | Pebble Hammer |
+| 24 | `RATBOYKITCHEN` | Ratboy's Zhuge Crossbow |
+| 25 | `REBORN` | Impaled Freak |
+| 26 | `REDVOX` | Voxord |
+| 27 | `SAOMATIC` | Starlight Blade |
+| 28 | `SHIBARI` | Preservation Asanawa + Stagnation Asanawa + Starvation Asanawa |
+| 29 | `THEB33WITHKNEES` | Normal 72 Year Old Blade + B33 Punch + Ratpod |
+| 30 | `VERHO` | Thief's Mask |
+| 31 | `VINESAUCE` | Vineshroom |
+| 32 | `YUSUKEYAZAWA` | Grilled Vegetable Skewer |
+| 33 | `ZERK` | Zerkhander |
 
 ## Sources
 
@@ -75,3 +115,4 @@ What each status effect does is on the [Status Effects](Status-Effects) page.
 - `FS_PlayerChar`: item use, `ApplyRejuvenatingPotion`, `TryApplyRejuvPotion`, `ApplyPanacea`, `CanUsePanacea`, `ApplyWeaponXPOrb`, buff status components; `PlayerStatsAndUtils`: `CalculateHealingEffectMult`, `Calculate Full Defense Multiplier`, `Calculate Full Attack Power`.
 - The `PlayerBalance` asset: `HealingHerb1/2/3HealAmount` 30/60/90, `HealingPotion1/2/3HealAmount` 50/100/200, `Iron Skin Fruit/Potion Damage Reduction` 0.1/0.25, `BerserkFruit/PotionDamageIncrease` 0.1/0.25, `RadiantFruitRadiusAdd` 1000, `MagicRotResistAmount` 0.5, `MagicRotResistDuration` 120, `HealItemIncreaseOverTime_MaxMult` 1.5, `HealItemIncreaseOverTime_HrsToMax` 5, `GrimoireInkRequirement` 100.
 - Descriptions: the game's own item texts.
+- Grimoire passwords: the `Passwords` map in `Grimoire_Logic` (SHA-256 hash of the password → items to grant).
