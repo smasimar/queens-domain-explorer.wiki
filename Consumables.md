@@ -55,10 +55,11 @@ What each status effect does is on the [Status Effects](Status-Effects) page.
 
 | Item | Effect | Reusable |
 |---|---|---|
-| Travel Crystal Fragment | travel to a Crystal Monument | no, it breaks |
-| Travel Crystal | travel to a Crystal Monument | yes |
+| Travel Crystal Fragment | travel to the last Crystal Monument the player character used | no, it breaks |
+| Travel Crystal | travel to the last Crystal Monument the player character used | yes |
 | Wing Stone Fragment | travel to a Wing Altar | no, it crumbles |
 | Wing Stone | travel to a Wing Altar | yes |
+| Pigeon Fossil | opens a menu, like the Wing Stone's, to choose any Crystal Monument to travel to (probably only unlocked ones) | yes |
 
 ## Other
 
@@ -66,7 +67,6 @@ What each status effect does is on the [Status Effects](Status-Effects) page.
 |---|---|
 | Memento Mirror | used at certain places to summon the spirits of NPCs whose questline is complete, so that they give their memento |
 | Witch's Grimoire | write a password in it to receive a bonus weapon, accessory or item (see [Witch's Grimoire passwords](#witchs-grimoire-passwords)). It has 3 uses, plus one for every ink it makes; ink fills from the resources the player character's attacks generate. |
-| Pigeon Fossil | travel to any Crystal Monument (probably only unlocked ones). |
 | Ratpod | an easter egg: it plays a cutscene that ends with the game over screen |
 
 ## Witch's Grimoire passwords
