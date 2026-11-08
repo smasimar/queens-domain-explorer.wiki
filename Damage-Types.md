@@ -50,7 +50,7 @@ Each hit is also labelled by counting its types: if more of them are weaknesses 
 
 ## Azure Fire (Magic Fire)
 
-Weapons with Azure Fire convert part of each hit into fire (the "X% of damage as Magic Fire" notes on the [Main Weapons](Main-Weapons) page). For a hit of damage D with X converted:
+Weapons with Azure Fire convert part of each hit into fire (the "X% of damage as Magic Fire" notes on the [Main Weapon List](Weapon-List)). For a hit of damage D with X converted:
 
 - The direct hit becomes D × (1 − X) + X. At 100% conversion the direct hit deals 1.
 - The fire gets D × 1.2 × X.
