@@ -5,6 +5,7 @@
 - [Weapons](Weapons)
   - [Main Weapon List](Weapon-List)
   - [Throwing Weapon List](Throwing-Weapon-List)
+- [Farming](Farming)
 - [Mechanics](Mechanics)
   - [Character Stats](Character-Stats)
   - [Weapon Damage](Weapon-Damage)

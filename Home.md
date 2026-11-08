@@ -7,6 +7,7 @@ Research notes on Queen's Domain game mechanics, taken from the game's own data.
 - [Weapons](Weapons)
   - [Main Weapon List](Weapon-List): all 106 Main Weapons.
   - [Throwing Weapon List](Throwing-Weapon-List): all 25 Throwing Weapons.
+- [Farming](Farming): where to farm Coins and Spirit Oil, and how drops work.
 - [Mechanics](Mechanics)
   - [Character Stats](Character-Stats): how the player character's stats are calculated and how bonuses combine.
   - [Weapon Damage](Weapon-Damage): Power, levels, upgrades, speed, Throwing Weapon recharge.

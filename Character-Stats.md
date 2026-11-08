@@ -43,7 +43,7 @@ Each ailment's resistance = its own value + `AllResistances`, clamped to 0–100
 ## Luck and drops
 
 - Luck from all accessories is added (Fossilized Fish 25, White Branch 20, Thief's Mask 10, Chill Amulet 5, Jank 5), plus Luck from Fish Meals.
-- Drop chance bonus = Luck ÷ 100 × 5. The drop roll uses a multiplier of 1 + that bonus, so Luck 20 doubles the drop chance and Luck 10 makes it ×1.5.
+- Drop chance bonus = Luck ÷ 100 × 5. The drop roll uses a multiplier of 1 + that bonus, so Luck 20 doubles the drop chance and Luck 10 makes it ×1.5. How drops roll, and where to farm: [Farming](Farming).
 
 ## Recharge and Ultra
 

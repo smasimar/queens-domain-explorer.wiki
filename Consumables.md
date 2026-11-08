@@ -49,7 +49,7 @@ What each status effect does is on the [Status Effects](Status-Effects) page.
 | Item | Effect |
 |---|---|
 | Rejuvenating Water | refills Energy Cells, the special attack charges of the equipped Main Weapons, and Throwing Weapon charges. It can only be used when Energy is not full. |
-| Spirit Oil | gives the Main Weapon in hand 250 weapon XP (2.5 levels); accessory bonuses do not apply. See [Weapon XP](Resource-Generation#weapon-xp). |
+| Spirit Oil | gives the Main Weapon in hand 250 weapon XP (2.5 levels); accessory bonuses do not apply. See [Weapon XP](Resource-Generation#weapon-xp); where to get it: [Farming](Farming#spirit-oil). |
 
 ## Travel
 

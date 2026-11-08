@@ -36,7 +36,7 @@ Main Weapons need **100 weapon XP per level** (see [Weapon Damage](Weapon-Damage
 - **What matters is how much power meter (or Energy) the attacks spend on hits.** With full-meter attacks, every weapon earns about 1.5 XP per second of meter spent, whatever its speed: a slow weapon spends more meter per swing but swings less often.
 - **Weakness and resistance change XP by only ±10%.** Hitting a weakness is slightly better; it is not worth seeking out tough enemies for it.
 - **Hitting a group does not help**, because each attack counts once. A single durable enemy that can be hit again and again without killing it works as well as anything.
-- Wear the Training Band and the Extravagant Hourglass for double weapon XP, and use Spirit Oil on the weapon to level.
+- Wear the Training Band and the Extravagant Hourglass for double weapon XP, and use Spirit Oil on the weapon to level. Spirit Oil is cheapest to buy in the shop with Coins; see [Farming](Farming).
 
 ## Special attack charges
 
