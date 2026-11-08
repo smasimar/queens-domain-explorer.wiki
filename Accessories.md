@@ -1,6 +1,6 @@
 # Accessories
 
-What each accessory does, with the real numbers. The in-game descriptions are mostly vague; the values below come from the game's own data (each accessory's `DataTags`) and from the Blueprint code that reads them. Game version: the Steam build of November 2026.
+What each accessory does, with the real numbers. The in-game descriptions are mostly vague; the values below come from the game's own data (each accessory's `DataTags`) and from the Blueprint code that reads them. Game version: 1.01.05 (patch of 6 November 2026).
 
 ## Summary
 
