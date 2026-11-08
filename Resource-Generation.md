@@ -1,6 +1,6 @@
 # Resource Generation
 
-Part of [Mechanics](Mechanics): [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger)
+Part of [Mechanics](Mechanics): [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
 
 How attacks generate resources, and how resources become Weapon XP and special attack charges. Game version: 1.01.05 (patch of 6 November 2026).
 

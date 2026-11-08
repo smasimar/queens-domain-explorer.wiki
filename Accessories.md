@@ -78,6 +78,8 @@ Most values from all equipped accessories are **added together** before they are
 
 ### Status resistance
 
+What each status effect does is on the [Status Effects](Status-Effects) page.
+
 Each ailment's resistance = its own value + `AllResistances`, clamped to 0–100%, then multiplied by (1 + the Main Weapon's bonus for that ailment, if any).
 
 - **At 100% you are immune**: the game does not apply an ailment if its resistance is 100%.

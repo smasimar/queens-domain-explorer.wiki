@@ -9,5 +9,6 @@
   - [Damage Types](Damage-Types)
   - [Resource Generation](Resource-Generation)
   - [Stagger](Stagger)
+  - [Status Effects](Status-Effects)
 
 [Open the explorer](https://smasimar.github.io/queens-domain-explorer/)

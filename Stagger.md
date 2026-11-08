@@ -1,6 +1,6 @@
 # Stagger
 
-Part of [Mechanics](Mechanics): [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger)
+Part of [Mechanics](Mechanics): [Weapon Damage](Weapon-Damage) · [Damage Types](Damage-Types) · [Resource Generation](Resource-Generation) · [Stagger](Stagger) · [Status Effects](Status-Effects)
 
 How hits build stagger on enemies and what a stagger does. Values come from the game's Blueprint code (`EnemyBase`, `PlayerStatsAndUtils`, `DaggerChargeLogic`) and the `PlayerBalance` asset. Game version: 1.01.05 (patch of 6 November 2026).
 
