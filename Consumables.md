@@ -59,7 +59,7 @@ What each status effect does is on the [Status Effects](Status-Effects) page.
 | Travel Crystal | travel to the last Crystal Monument the player character used | yes |
 | Wing Stone Fragment | travel to a Wing Altar | no, it crumbles |
 | Wing Stone | travel to a Wing Altar | yes |
-| Pigeon Fossil | opens a menu, like the Wing Stone's, to choose any Crystal Monument to travel to (probably only unlocked ones) | yes |
+| Pigeon Fossil | opens a menu, like the Wing Stone's, to choose any Crystal Monument to travel to (probably only unlocked ones) | not checked |
 
 ## Other
 
