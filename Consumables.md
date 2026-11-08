@@ -66,7 +66,7 @@ What each status effect does is on the [Status Effects](Status-Effects) page.
 | Item | Effect |
 |---|---|
 | Memento Mirror | used at certain places to summon the spirits of NPCs whose questline is complete, so that they give their memento |
-| Witch's Grimoire | write a password in it to receive a bonus weapon, accessory or item (see [Witch's Grimoire passwords](#witchs-grimoire-passwords)). It has 3 uses, plus one for every ink it makes; ink fills from the resources the player character's attacks generate. |
+| Witch's Grimoire | write a password in it to receive a bonus weapon, accessory or item (see [Witch's Grimoire passwords](#witchs-grimoire-passwords)). It has 3 uses, plus one for every ink it makes; ink fills from the [resources](Resource-Generation#resources) the player character's attacks generate. |
 | Ratpod | an easter egg: it plays a cutscene that ends with the game over screen |
 
 ## Witch's Grimoire passwords
