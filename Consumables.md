@@ -66,12 +66,12 @@ What each status effect does is on the [Status Effects](Status-Effects) page.
 |---|---|
 | Memento Mirror | used at certain places to summon the spirits of NPCs whose questline is complete, so that they give their memento |
 | Witch's Grimoire | write a password in it to receive a bonus weapon, accessory or item (see [Witch's Grimoire passwords](#witchs-grimoire-passwords)). It has 3 uses, plus one for every ink it makes; ink fills from the resources the player character's attacks generate. |
-| Pigeon Fossil | travel to any Crystal Monument (probably only unlocked ones). Reusable. |
+| Pigeon Fossil | travel to any Crystal Monument (probably only unlocked ones). |
 | Ratpod | an easter egg: it plays a cutscene that ends with the game over screen |
 
 ## Witch's Grimoire passwords
 
-Each password gives the listed items once. Write it in capital letters. All 33 passwords are confirmed against the game's data: the game stores only a SHA-256 hash of each password, and every password below matches one.
+Write each password in capital letters. The game records which passwords were used (`GrimoirePasswordsUsed` in the save). All 33 passwords are confirmed against the game's data: the game stores only a SHA-256 hash of each password, and every password below matches one.
 
 | # | Password | Gives |
 |---|---|---|
