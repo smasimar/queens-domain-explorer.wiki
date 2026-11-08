@@ -15,7 +15,7 @@ The real numbers behind every Main Weapon. Values come from each weapon's stats 
 - **Speed** on the weapon screen is the time to fill the power meter (charge time). The screen shows the label nearest to it: 2 s Very Fast, 2.5 s Fast, 3 s Average, 4 s Slow, 6 s Very Slow, 7 s Extremely Slow.
 - **Damage type** is the type the weapon screen shows.
 - Weapons that do not set a value use the game's default: Power 10, speed 3 s (Average), damage type Slash, maximum level 10. The Power and speed defaults are confirmed in game (Ancient Short Sword: Power 10, Average).
-- **Evolution**: some weapons turn into another weapon. The table names the result; each weapon's own script decides when it happens.
+- **Evolution**: some weapons turn into another weapon, and two turn into an item (Jar Club, Trident). The table names the result; each weapon's own script decides when it happens.
 
 ## Weapons
 
@@ -45,9 +45,9 @@ In inventory order. "Power at MAX" is Power with the full level bonus. "—" in 
 | Silver Longhammer | 12 | 15.6 | 13 | 20 / 21 | Mundane | Slow (4 s) | Impact |  |
 | Rusted Greataxe | 8 | 10.4 | 8 | — | — | Average (3.5 s) | Slash + Impact | evolves into Okbujo's Silver Garden |
 | Black Steel Greataxe | 11 | 14.3 | 12.1 | 18 / 18.8 | Mundane | Average (3.5 s) | Slash + Impact |  |
-| Jar Club | 10 | 11.5 | 11 | — | — | Slow (4 s) | Impact | max level 5; evolves (needs JarHammerTreasure) |
+| Jar Club | 10 | 11.5 | 11 | — | — | Slow (4 s) | Impact | max level 5; at MAX the jar breaks and leaves the Symbol of Jigeki (a Treasure) inside |
 | Reinforced Jar Club | 14 | 18.2 | 15.4 | 22 / 23.9 | Mundane | Slow (4 s) | Impact |  |
-| Trident | 8 | 9.2 | 9 | — | — | Average (3.5 s) | Pierce | max level 5; evolves (needs TridentKey_02) |
+| Trident | 8 | 9.2 | 9 | — | — | Average (3.5 s) | Pierce | max level 5; at MAX the handle breaks off and the head becomes the Trident Key - Ruby |
 | Sturdy Trident | 12 | 15.6 | 13.2 | 19 / 14 | Mundane | Average (3.5 s) | Pierce |  |
 | Cestus | 8 | 10.4 | 8 | 13 / 13 | Common | Very Fast (2 s) | Impact |  |
 | Silver Needle | 8 | 10.4 | 9 | 13 / 14 | Common | Fast (2.5 s) | Pierce |  |
