@@ -33,6 +33,8 @@ Resource-charged weapons fill from **resources**, which your attacks generate wh
 
 Both kinds are multiplied by your **magic rate**: Akumu Amulet +20%, Chill Amulet +10%, Zerkhander and Starlight Blade while held, and Lobster Meals.
 
+## Charges per weapon
+
 "One charge takes" below assumes a magic rate of 1. For resource weapons it is the resources needed (about one per second of power meter spent on hits).
 
 | Weapon | Charges by | Max charges | Points per charge | One charge takes |
