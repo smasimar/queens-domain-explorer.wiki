@@ -6,6 +6,6 @@ How the game's combat numbers work, taken from its Blueprint code and native cod
 - [Damage Types](Damage-Types): how damage types and enemy resistances combine, and how Poison and Azure Fire work.
 - [Resource Generation](Resource-Generation): how attacks generate resources, and how resources give Weapon XP and special attack charges.
 - [Stagger](Stagger): how hits build stagger on enemies, what changes it, and what a stagger does.
-- [Status Effects](Status-Effects): what Poison, Heavy, Weaken, Disease, Sticky, Binding, Paralysis, Azure Flame, Magic Rot and Wound do to you and to enemies.
+- [Status Effects](Status-Effects): what Poison, Heavy, Weaken, Disease, Sticky, Binding, Paralysis, Azure Flame, Magic Rot and Wound do to the player character and to enemies.
 
 The weapons themselves are under [Weapons](Weapons); accessory effects are on [Accessories](Accessories).

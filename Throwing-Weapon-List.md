@@ -4,7 +4,7 @@ Part of [Weapons](Weapons): [Main Weapon List](Weapon-List) · [Throwing Weapon 
 
 Every Throwing Weapon with its numbers, in inventory order. How to read them is on [Weapon Damage](Weapon-Damage#throwing-weapons). Game version: 1.01.05 (patch of 6 November 2026).
 
-- **Damage** is a multiplier of your attack power (0.3 = 30%).
+- **Damage** is a multiplier of the player character's attack power (0.3 = 30%).
 - **Recharge** is the time for one thrown copy to return, before Silver Bangle, Thief's Mask and magic rate.
 - **Speed** is the label the item screen shows.
 - **Stagger force** sets how much [stagger](Stagger) a hit adds: force × recharge time × 0.2.
@@ -41,7 +41,7 @@ Every Throwing Weapon with its numbers, in inventory order. How to read them is 
 
 ## Notes
 
-- "Hits heal 100% of the damage" (Vampiric Blade) works like life steal on Main Weapons: each hit heals you for that share of the damage it deals.
+- "Hits heal 100% of the damage" (Vampiric Blade) works like life steal on Main Weapons: each hit heals the player character for that share of the damage it deals.
 - "Enemies it hits: drop chance +200%" (Mystical Nut of the White Tree): a hit marks the enemy, and when it dies its drop roll gets +200%.
 - The Strange Stone Block becomes Wodaso's Power Cube when its Epha magic is dispelled (item description).
 - What the Power Cube's "jackpot" does was not traced.

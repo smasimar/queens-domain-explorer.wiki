@@ -6,7 +6,7 @@ How attacks generate resources, and how resources become Weapon XP and special a
 
 ## Resources
 
-Your attacks generate **resources** when they hit an enemy. Resources give your Main Weapon XP, fill special attack charges and charge Ultra. They do **not** come from kills, and do **not** depend on how much damage the hit deals.
+The player character's attacks generate **resources** when they hit an enemy. Resources give the Main Weapon XP, fill special attack charges and charge Ultra. They do **not** come from kills, and do **not** depend on how much damage the hit deals.
 
 **Resources per attack** depend on what the attack spends:
 
@@ -28,22 +28,22 @@ Main Weapons need **100 weapon XP per level** (see [Weapon Damage](Weapon-Damage
 
 **Weapon XP = resources × 1.5 × weapon XP multiplier.** The multiplier is 1 + the sum of `WeaponXPIncrease` from accessories: Training Band +50%, Extravagant Hourglass +50%, both +100%. The Preservation Asanawa blocks all weapon XP.
 
-**Spirit Oil** gives the weapon in your hand 250 XP (2.5 levels) directly. Accessory multipliers do not apply to it.
+**Spirit Oil** gives the weapon in the player character's hand 250 XP (2.5 levels) directly. Accessory multipliers do not apply to it.
 
 ### Farming weapon XP
 
 - **The enemy does not matter.** A starting-area enemy gives the same weapon XP per hit as an endgame enemy. Killing gives nothing extra.
-- **What matters is how much power meter (or Energy) you spend on hits.** With full-meter attacks, every weapon earns about 1.5 XP per second of meter spent, whatever its speed: a slow weapon spends more meter per swing but swings less often.
+- **What matters is how much power meter (or Energy) the attacks spend on hits.** With full-meter attacks, every weapon earns about 1.5 XP per second of meter spent, whatever its speed: a slow weapon spends more meter per swing but swings less often.
 - **Weakness and resistance change XP by only ±10%.** Hitting a weakness is slightly better; it is not worth seeking out tough enemies for it.
-- **Hitting a group does not help**, because each attack counts once. A single durable enemy that you can hit again and again without killing it works as well as anything.
-- Wear the Training Band and the Extravagant Hourglass for double weapon XP, and use Spirit Oil on the weapon you want to level.
+- **Hitting a group does not help**, because each attack counts once. A single durable enemy that can be hit again and again without killing it works as well as anything.
+- Wear the Training Band and the Extravagant Hourglass for double weapon XP, and use Spirit Oil on the weapon to level.
 
 ## Special attack charges
 
 Weapons whose special attack uses charges store **points**. Each charge costs a set number of points (different for each weapon), and a weapon holds up to its maximum number of charges. A weapon gains points in one of two ways:
 
 - **From resources** (`ChargeViaResourceGen`): every time the weapon's hits generate resources, it gains resources × 1.5 points. See [Resources](#resources) above.
-- **Over time** (`ChargeOverTime`): the weapon gains 0.33 points per second. It does **not** gain anything from resources, so how you fight does not matter. While you have Binding, these weapons lose points instead (slower with Binding resistance).
+- **Over time** (`ChargeOverTime`): the weapon gains 0.33 points per second. It does **not** gain anything from resources, so the way the player character fights does not matter. While the player character has Binding, these weapons lose points instead (slower with Binding resistance).
 
 - **A special attack that spends charges gives no points**, so a weapon cannot refill itself with its own special attack.
 
@@ -51,7 +51,7 @@ Weapons whose special attack uses charges store **points**. Each charge costs a 
 
 ### Magic rate
 
-Both kinds are multiplied by your **magic rate**: Akumu Amulet +20%, Chill Amulet +10%, Zerkhander and Starlight Blade while held, and Lobster Meals.
+Both kinds are multiplied by the player character's **magic rate**: Akumu Amulet +20%, Chill Amulet +10%, Zerkhander and Starlight Blade while held, and Lobster Meals.
 
 ### Charges per weapon
 

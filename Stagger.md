@@ -6,13 +6,13 @@ How hits build stagger on enemies and what a stagger does. Values come from the 
 
 ## What a stagger does
 
-Every enemy has a **stagger threshold** (`StaggerStacks` in its data). Your hits add **stagger** to the enemy. When the enemy's stagger reaches its threshold, the enemy is **staggered**:
+Every enemy has a **stagger threshold** (`StaggerStacks` in its data). The player character's hits add **stagger** to the enemy. When the enemy's stagger reaches its threshold, the enemy is **staggered**:
 
 - It stops moving and stops its attack, and plays its stagger animation (at least 1 s).
 - It cannot act until the animation ends plus 0.5 s.
 - Its stagger goes back to 0.
 
-Stagger fades if you stop: 6 s after your last hit that added stagger, the enemy starts to lose 3 stagger at a time.
+Stagger fades when the hits stop: 6 s after the last hit that added stagger, the enemy starts to lose 3 stagger at a time.
 
 Typical thresholds: most normal enemies have 9 (Ratty Bug, Giant Spider, skeletons). Big enemies have more: the Mossy Golem and the Bone Machine have 30, and bosses such as Dagoom the Sea King and Queen Siraatsu have 50. The highest is 70.
 

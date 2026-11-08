@@ -131,8 +131,8 @@ Grouped by the Data Module that upgrades them; within each group, in inventory o
 
 ## Notes on special stats
 
-- "While held" effects (damage reduction, light radius, regeneration, Luck, magic rate, resistances) count only while the weapon is in your hand. A held weapon's damage reduction multiplies the damage you take by (1 − value), like an extra accessory.
-- "Hits heal X% of the damage" works like the Blood Angel Pendant: each hit heals you for that share of the damage dealt.
+- "While held" effects (damage reduction, light radius, regeneration, Luck, magic rate, resistances) count only while the weapon is in the player character's hand. A held weapon's damage reduction multiplies the damage the player character takes by (1 − value), like an extra accessory.
+- "Hits heal X% of the damage" works like the Blood Angel Pendant: each hit heals the player character for that share of the damage dealt.
 - Status durations ("inflicts Heavy (10 s)") are how long the effect lasts on the enemy.
 - Area of effect is the radius of the special attack, in metres (100 game units = 1 m).
 - Energy weapons use Energy Cells; see Energy Cell recharge on the [Accessories](Accessories) page.

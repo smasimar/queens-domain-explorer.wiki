@@ -62,7 +62,7 @@ On the enemy:
 - The fire amount is multiplied by the enemy's fire level (×1, ×1.25, ×0.5). Fire-immune enemies get no fire at all.
 - The fire goes into a **fire pool** on the enemy. Every 0.5 s the enemy takes 25% of the pool as damage (at least 1, and never more than what is left), and that amount leaves the pool. The fire ends when less than 0.05 is left.
 
-**Azure Fire stacks.** Every new hit adds its fire to the same pool. A bigger pool burns faster (25% of a bigger number), and the total fire damage is the sum of everything you added. Most of a pool burns in the first few seconds: after 2 s about 68% is gone, after 4 s about 90%; the rest burns at 1 per tick.
+**Azure Fire stacks.** Every new hit adds its fire to the same pool. A bigger pool burns faster (25% of a bigger number), and the total fire damage is the sum of all the fire added. Most of a pool burns in the first few seconds: after 2 s about 68% is gone, after 4 s about 90%; the rest burns at 1 per tick.
 
 Example: three hits that each add 20 fire make a pool of 60. The next ticks deal 15, 11.3, 8.4, 6.3, … for 60 damage in total.
 
@@ -84,7 +84,7 @@ On the enemy:
 2. The new poison is added to it.
 3. The 12-tick timer starts again, so each tick now deals (kept + new) ÷ 12.
 
-No poison is lost: the total poison damage is always the sum of everything you applied. Re-applying makes the ticks bigger but spreads the leftover over a new 12 seconds.
+No poison is lost: the total poison damage is always the sum of all the poison applied. Re-applying makes the ticks bigger but spreads the leftover over a new 12 seconds.
 
 Example: a hit adds 24 poison, so the enemy takes 2 per second. After 6 seconds (12 dealt, 12 left) another hit adds 24. The pool is now 12 + 24 = 36 over 12 new ticks, 3 per second. Total: 12 + 36 = 48 = 24 + 24.
 

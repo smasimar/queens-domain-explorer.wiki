@@ -20,7 +20,7 @@ What each accessory does, with the real numbers. The in-game descriptions are mo
 | Agate Link Charm | +50% Binding resistance |
 | Jasper Tear Charm | +25% Magic Rot resistance ¹ |
 | Puwema's Blessing | regenerate 3 HP per second |
-| Blood Angel Pendant | heal 20% of the damage you deal |
+| Blood Angel Pendant | heals 20% of the damage the player character deals |
 | Lantern | light radius 9 m ² |
 | Amulet of the White Branch | Luck +20 (drop chance ×2) |
 | Silver Bangle | Throwing Weapons recharge 25% faster (time ×0.75) |
@@ -38,14 +38,14 @@ What each accessory does, with the real numbers. The in-game descriptions are mo
 | Anima Mundi Blessing | blocks one hit completely, then recharges in 30 s |
 | Akumu Amulet | +20% magic rate (Ultra charge), Energy Cells recharge 10% faster |
 | Chill Amulet | +10% max HP, +2 base damage, +5% resistance to all status ailments, Luck +5, +10% attack speed, +10% magic rate, +10% healing |
-| How to Tolerate Jank | you take double damage, healing is doubled, Luck +5 |
+| How to Tolerate Jank | the player character takes double damage, healing is doubled, Luck +5 |
 | King Abraon's Crown | enemies have double HP and deal double damage, but give double XP ³ |
-| Stagnation Asanawa | you get no XP |
+| Stagnation Asanawa | the player character gets no XP |
 | Starvation Asanawa | all Meal bonuses are switched off |
-| Preservation Asanawa | your Main Weapons get no XP |
+| Preservation Asanawa | Main Weapons get no XP |
 | Mask of Second Sight | with the right lens fitted, shows and dispels the magic of the four gods |
 | Fossilized Fish | +15% resistance to all status ailments, Luck +25 (drop chance ×2.25) |
-| Fossilized Anemone | falling into deep water or a pit puts you back on safe ground with no damage |
+| Fossilized Anemone | falling into deep water or a pit puts the player character back on safe ground with no damage |
 | Flying Mushroom Fossil | hold Jump in the air to fly straight up at 5 m/s, up to 20 m per charge; the charge refills in 34 s |
 | Sonic Crystal Fossil | movement speed ×2 |
 
@@ -53,7 +53,7 @@ What each accessory does, with the real numbers. The in-game descriptions are mo
 
 ² Light radius is set by native code. With the Lantern and the Orbewa Holy Amulet both equipped, the light radius is larger than with either one alone (tested in game). The exact rule is not known.
 
-³ Only enemies that spawn while you wear the crown are affected, which is why its description says the curse "may take some time to take effect".
+³ Only enemies that spawn while the player character wears the crown are affected, which is why its description says the curse "may take some time to take effect".
 
 ## How the stats work
 
@@ -64,7 +64,7 @@ Most values from all equipped accessories are **added together** before they are
 - **Damage bonuses add up** (`DamageMultiplier`: Strength Charm 1.1, Brutal Amulet 1.25, Knight's Crest 1.1). The equipment multiplier is 1 + the sum of the bonuses: Strength Charm and Brutal Amulet together give ×1.35, not ×1.375. Tested in game: attack power 101 → 111 with Strength, 126 with Brutal, 137 with both.
 - Attack power = base power × equipment multiplier × Disease and Berserk effects.
 - **Base power** = 10 + 0.75 per level + 0.75 per Meat Meal + `BaseDamageIncrease` (Chill Amulet +2).
-- **Damage reductions multiply** (`DamageReductionPercent`: Protection Charm 0.10, Warding Amulet 0.25, Royal Crest 0.10, Orbewa Holy Amulet 0.10). Each one multiplies the damage you take by (1 − value): Protection Charm and Warding Amulet together give 1 − 0.90 × 0.75 = 32.5%, not 35%. Tested in game: the status screen shows 32% Damage Res.
+- **Damage reductions multiply** (`DamageReductionPercent`: Protection Charm 0.10, Warding Amulet 0.25, Royal Crest 0.10, Orbewa Holy Amulet 0.10). Each one multiplies the damage the player character takes by (1 − value): Protection Charm and Warding Amulet together give 1 − 0.90 × 0.75 = 32.5%, not 35%. Tested in game: the status screen shows 32% Damage Res.
 - **Total damage taken** = incoming damage × defense multiplier, where the defense multiplier = equipment × Weaken × Iron Skin, **but never below 0.25**. Damage reduction is capped at 75%.
 - **How to Tolerate Jank** multiplies damage taken by (1 + 1) = 2 after defense.
 - **Anima Mundi Blessing** cancels one hit completely, then needs 30 seconds to come back.
@@ -73,8 +73,8 @@ Most values from all equipped accessories are **added together** before they are
 
 - **Max HP** = (100 + 4 per level + 4 per Chicken Meal) × (1 + sum of `HPIncreasePercent`). Life Charm, Knight's Crest and Chill Amulet each add 0.10.
 - **Regeneration** = (sum of `RegenPerSecond` + the Main Weapon's own regen) × healing multiplier, applied once per second. Puwema's Blessing gives 3, Aganmi's Necklace gives 1.
-- **Healing multiplier** = (1 + 0.1 per Pizza Meal) × a bonus that grows with time since your last rest × (1 + sum of `HealingEffectIncrease`). Chill Amulet adds 0.10; How to Tolerate Jank adds 1 (double healing).
-- **Life steal** (Blood Angel Pendant): each hit you deal heals you for damage × 0.20. Damage-over-time ticks do not heal.
+- **Healing multiplier** = (1 + 0.1 per Pizza Meal) × a bonus that grows with time since the last rest × (1 + sum of `HealingEffectIncrease`). Chill Amulet adds 0.10; How to Tolerate Jank adds 1 (double healing).
+- **Life steal** (Blood Angel Pendant): each hit the player character deals heals the player character for damage × 0.20. Damage-over-time ticks do not heal.
 
 ### Status resistance
 
@@ -82,10 +82,10 @@ What each status effect does is on the [Status Effects](Status-Effects) page.
 
 Each ailment's resistance = its own value + `AllResistances`, clamped to 0–100%, then multiplied by (1 + the Main Weapon's bonus for that ailment, if any).
 
-- **At 100% you are immune**: the game does not apply an ailment if its resistance is 100%.
+- **At 100% the player character is immune**: the game does not apply an ailment if its resistance is 100%.
 - **Below 100%, resistance R weakens the ailment by R**:
   - Poison: damage per tick × (1 − R).
-  - Weaken: the extra damage you take is scaled by (1 − R).
+  - Weaken: the extra damage the player character takes is scaled by (1 − R).
   - Disease: the attack power loss is scaled by (1 − R).
   - Heavy: the attack and charge speed loss and the movement slow-down are scaled by (1 − R).
   - Sticky: wears off 1 / (1 − R) times faster, so it lasts (1 − R) as long.
@@ -111,20 +111,20 @@ Each ailment's resistance = its own value + `AllResistances`, clamped to 0–100
 - **XP** multiplier = (1 + sum of `XPIncrease`) × (1 + the Main Weapon's XP bonus). Accessories add up: Wodaso's Guidance and the Growth Apparatus together give +75%.
 - **Main Weapon XP** multiplier = 1 + sum of `WeaponXPIncrease` (Training Band and Extravagant Hourglass 0.50 each).
 - **Stagnation Asanawa** and **Preservation Asanawa** block XP and Main Weapon XP completely.
-- **Starvation Asanawa** makes the game ignore every Meal you have eaten: Chicken (max HP), Meat (damage), Clam (attack speed), Lobster (magic rate), Fish (resistances, Luck) and Pizza (healing).
+- **Starvation Asanawa** makes the game ignore every Meal the player character has eaten: Chicken (max HP), Meat (damage), Clam (attack speed), Lobster (magic rate), Fish (resistances, Luck) and Pizza (healing).
 
 ### Fossils
 
 The four fossils are accessories too, but the game keeps them in a separate folder (`/Game/Artifacts/`).
 
 - **Fossilized Fish**: `AllResistances` 0.15 and Luck 25. Its description ("fills your belly") is only flavour. The stats are about the same as 7 or 8 Fish Meals (+2% resistance and +1 Luck each).
-- **Fossilized Anemone** (`ItemTags.PitImmunity`): when you fall into deep water or a death pit, the game skips the pit damage and puts you back on safe ground.
+- **Fossilized Anemone** (`ItemTags.PitImmunity`): when the player character falls into deep water or a death pit, the game skips the pit damage and puts the player character back on safe ground.
 - **Flying Mushroom Fossil**: hold Jump while in the air to boost straight up at 500 units/s (5 m/s). One charge gives up to 2000 units (20 m) of height. `RechargeTime` is 34 s.
-- **Sonic Crystal Fossil**: `MovementSpeedMultiplier` 2 multiplies your maximum walk and run speed by 2.
+- **Sonic Crystal Fossil**: `MovementSpeedMultiplier` 2 multiplies the player character's maximum walk and run speed by 2.
 
 ### King Abraon's Crown
 
-While you wear it, enemies that spawn get ×2 HP and ×2 damage and give ×2 XP when killed.
+While the player character wears it, enemies that spawn get ×2 HP and ×2 damage and give ×2 XP when killed.
 
 ## Sources
 
