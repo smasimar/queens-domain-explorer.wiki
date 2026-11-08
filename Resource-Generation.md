@@ -112,7 +112,7 @@ Both kinds are multiplied by the player character's **magic rate**: Akumu Amulet
 
 While the player character carries the [Witch's Grimoire](Consumables), resources also fill its quill with ink. Each full ink gives the Grimoire one more use (see the [password list](Consumables#witchs-grimoire-passwords)).
 
-- **Ink points gained = resources × 0.1.** With the **Grimoire Ink Enhancer** (found in the Ancient World secret zone, `760_SZ_AUT`), it is × 0.3, three times as fast.
+- **Ink points gained = resources × 0.1.** With the **Grimoire Ink Enhancer** (found in the Witch's room in Record of Sin), it is × 0.3, three times as fast.
 - **One ink needs 100 points**: about 1,000 resources without the Enhancer, about 333 with it.
 - Points stop at 101 and reset to 0 when an ink is made, so extra resources past a full ink are lost.
 
