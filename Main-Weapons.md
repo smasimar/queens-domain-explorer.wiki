@@ -27,10 +27,10 @@ Weapon XP comes from **resources**, which your attacks generate when they hit an
 |---|---|
 | Each second of power meter | 1 |
 | Each Energy Cell | 10 |
-| Each second of Throwing Weapon recharge | 0.1 |
 | Each weapon ability point (special attack charges) | 0.5 |
 
 - Area-of-effect hits give half.
+- **Throwing Weapons give no weapon XP.** Their hits generate resources (for Ultra charge), but the game skips weapon XP for them, and the XP does not go to your Main Weapon either.
 - Each attack counts **once**, even when it hits several enemies.
 - A "bonus" hit (more of its damage types are weaknesses than resistances) gives +10%; a "resisted" hit gives −10%. See [Damage Types](Damage-Types). Damage itself does not matter.
 - A charged attack gives a small extra bonus.
