@@ -13,7 +13,7 @@ The real numbers behind every Main Weapon. Values come from each weapon's stats 
   2. its Data Module brought to Ossi (see the table), and
   3. Coins: Holy 8, Magic 7, Ancient 6, Dark 7, High Tech 9, Siraatsu's 7, Common 5, Otherworldly 9, House Abraon 7, Mundane 5.
 - **Speed** on the weapon screen is the time to fill the power meter (charge time). The screen shows the label nearest to it: 2 s Very Fast, 2.5 s Fast, 3 s Average, 4 s Slow, 6 s Very Slow, 7 s Extremely Slow.
-- **Damage type** is the type the weapon screen shows.
+- **Damage type** is the type the weapon screen shows. How damage types, enemy resistances, Poison and Azure Fire work is on the [Damage Types](Damage-Types) page.
 - Weapons that do not set a value use the game's default: Power 10, speed 3 s (Average), damage type Slash, maximum level 10. The Power and speed defaults are confirmed in game (Ancient Short Sword: Power 10, Average).
 - **Evolution**: some weapons turn into another weapon, and two turn into an item (Jar Club, Trident). The table names the result; each weapon's own script decides when it happens.
 
