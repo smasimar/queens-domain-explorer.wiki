@@ -1,6 +1,7 @@
 **[Home](Home)**
 
 - [Accessories](Accessories)
+- [Consumables](Consumables)
 - [Weapons](Weapons)
   - [Main Weapon List](Weapon-List)
   - [Throwing Weapon List](Throwing-Weapon-List)

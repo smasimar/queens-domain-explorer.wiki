@@ -3,6 +3,7 @@
 Research notes on Queen's Domain game mechanics, taken from the game's own data.
 
 - [Accessories](Accessories): what each accessory does, with exact numbers.
+- [Consumables](Consumables): what each consumable item does: healing, cures, buffs, travel and more.
 - [Weapons](Weapons)
   - [Main Weapon List](Weapon-List): all 106 Main Weapons.
   - [Throwing Weapon List](Throwing-Weapon-List): all 25 Throwing Weapons.
